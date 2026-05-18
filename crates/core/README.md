@@ -56,7 +56,9 @@ match parser.parse() {
   - Hex format: `#FF00FF` (magenta)
   - RGB format: `rgb(255,0,255)` (magenta)
 
-> Use the `fg=` attribute for background colors and the `bg=` attribute for background colors.
+> Use the `fg=` attribute for foreground colors and `bg=` attribute for background colors.
+>
+> Use the `ul=` attribute for underline colors (only 256-Color Palette and True RGB Colors are supported).
 
 #### Example
 
@@ -119,3 +121,21 @@ See [`Error`] documentation for details.
 
 The core library is designed to be `no_std` compatible, though it requires an allocator
 for string processing. Standard library features are used only when necessary.
+
+## Terminal Support
+
+Clyle works on any terminal supporting ANSI escape sequences:
+
+- ✅ Most modern terminals (bash, zsh, PowerShell 7+, etc.)
+- ✅ Windows 10+ (with ANSI support enabled or Windows Terminal)
+- ✅ macOS Terminal and iTerm2
+- ℹ️ Always test on your target platform to ensure color support
+
+## License
+
+Clyle is dual-licensed under either of:
+
+- **Apache License, Version 2.0** ([LICENSE-APACHE](LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
+- **MIT License** ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+
+Choose whichever license works best for your use case.

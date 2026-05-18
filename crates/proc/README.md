@@ -141,3 +141,21 @@ Alternatively, import directly from this crate:
 ```rust
 use clyle_proc::clyle;
 ```
+
+## Terminal Support
+
+Clyle works on any terminal supporting ANSI escape sequences:
+
+- ✅ Most modern terminals (bash, zsh, PowerShell 7+, etc.)
+- ✅ Windows 10+ (with ANSI support enabled or Windows Terminal)
+- ✅ macOS Terminal and iTerm2
+- ℹ️ Always test on your target platform to ensure color support
+
+## License
+
+Clyle is dual-licensed under either of:
+
+- **Apache License, Version 2.0** ([LICENSE-APACHE](LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
+- **MIT License** ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+
+Choose whichever license works best for your use case.

@@ -1,8 +1,12 @@
 #![doc = include_str!("../README.md")]
 #![no_std]
 
+#[cfg(feature = "std")]
+extern crate std;
+
 extern crate alloc;
 
+use alloc::string::String;
 pub use error::Error;
 pub use parser::Parser;
 use scanner::*;
@@ -41,7 +45,7 @@ mod style;
 /// # }
 /// ```
 /// *See the [`crate`] documentation for detailed syntax.*
-pub fn try_clyle(s: &str) -> Result<alloc::string::String, Error> {
+pub fn try_clyle(s: &str) -> Result<String, Error> {
     Parser::new(s).parse()
 }
 
@@ -86,7 +90,7 @@ pub fn try_clyle(s: &str) -> Result<alloc::string::String, Error> {
 /// # }
 /// ```
 /// *See the [`crate`] documentation for detailed syntax.*
-pub fn clyle(s: &str) -> alloc::string::String {
+pub fn clyle(s: &str) -> String {
     match try_clyle(s) {
         Ok(s) => s,
         Err(e) => panic!("{e}"),
