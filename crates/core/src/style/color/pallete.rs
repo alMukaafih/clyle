@@ -1,4 +1,6 @@
-use std::fmt::Write;
+use core::fmt::Write;
+
+use alloc::string::String;
 
 use super::ColorKind;
 

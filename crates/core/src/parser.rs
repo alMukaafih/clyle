@@ -1,6 +1,7 @@
-use std::collections::HashMap;
-use std::mem::take;
-use std::ops::Range;
+use alloc::collections::BTreeMap;
+use alloc::string::String;
+use core::mem::take;
+use core::ops::Range;
 
 use crate::error::{Error, ErrorKind};
 use crate::scanner::{Scanner, Token, TokenType};
@@ -14,11 +15,11 @@ pub struct Parser<'c> {
     tag_name: Token<'c>,
     style: Style,
     pending: Option<Style>,
-    bindings: HashMap<&'c str, Style>,
+    bindings: BTreeMap<&'c str, Style>,
     closed: bool,
 }
 
-type Result<T> = std::result::Result<T, Error>;
+type Result<T> = core::result::Result<T, Error>;
 
 impl<'c> Parser<'c> {
     pub fn new(s: &'c str) -> Self {
@@ -30,7 +31,7 @@ impl<'c> Parser<'c> {
             tag_name: Token::default(),
             style: Style::new(),
             pending: None,
-            bindings: HashMap::with_capacity(16),
+            bindings: BTreeMap::new(),
             closed: false,
         }
     }

@@ -1,4 +1,6 @@
-use std::ops::{Deref, DerefMut};
+use core::ops::{Deref, DerefMut};
+
+use alloc::string::String;
 
 use crate::style::{Color, convert::FromU128};
 

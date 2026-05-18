@@ -19,6 +19,7 @@ name = "clyle-proc"
 version = "0.1.0"
 dependencies = [
  "clyle-core",
+ "proc-macro2",
  "quote",
  "syn",
 ]

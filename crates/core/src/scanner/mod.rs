@@ -191,13 +191,23 @@ impl<'c> Scanner<'c> {
             }],
             's' => [Strike / ("trike", Strike)],
             'u' => [Under / {
-                '1' => Under,
                 '2' => Under2,
                 '3' => Under3,
                 '4' => Under4,
                 '5' => Under5,
                 'l' => Ul,
-                'n' => ("der", Under),
+                'n' => {
+                    'd' => {
+                        'e' => {
+                            'r' => [Under / {
+                                '2' => Under2,
+                                '3' => Under3,
+                                '4' => Under4,
+                                '5' => Under5,
+                            }]
+                        }
+                    }
+                },
                 's' => ("e", Use),
                 'u' => ("e", Under2),
             }],

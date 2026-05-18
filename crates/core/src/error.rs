@@ -1,5 +1,5 @@
-use std::fmt::Display;
-use std::ops::Range;
+use core::fmt::Display;
+use core::ops::Range;
 
 use crate::scanner::TokenType;
 
@@ -47,7 +47,7 @@ impl Error {
 }
 
 impl Display for Error {
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         let s = match self.kind {
             ErrorKind::ExpectComma => "Expect ','",
             ErrorKind::ExpectColor => "Expect color",

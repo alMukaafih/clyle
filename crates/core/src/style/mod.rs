@@ -1,6 +1,7 @@
+use alloc::string::String;
 pub use color::*;
 pub use effect::*;
-use std::fmt::Debug;
+use core::fmt::Debug;
 
 use crate::TokenType;
 
@@ -349,7 +350,7 @@ impl Style {
 }
 
 impl Debug for Style {
-    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> std::fmt::Result {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         if f.alternate() {
             let mut d = f.debug_struct("Style");
 

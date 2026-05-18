@@ -1,4 +1,4 @@
-use std::ops::Range;
+use core::ops::Range;
 
 #[derive(Debug, Default, Clone)]
 pub struct Token<'c> {

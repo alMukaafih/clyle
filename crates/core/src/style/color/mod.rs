@@ -1,7 +1,8 @@
-use std::fmt::Write;
+use core::fmt::Write;
 
 use crate::style::convert::FromU128;
 
+use alloc::string::String;
 pub use ansi_color::AnsiColor;
 pub use pallete::Pallete;
 pub use rgb::Rgb;
